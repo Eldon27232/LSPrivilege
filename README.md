@@ -74,3 +74,7 @@ Licensed under [Apache License 2.0](LICENSE). Based on:
 - [NebuSec/CyberMeowfia](https://github.com/NebuSec/CyberMeowfia)
 - [JoinChang/ghostlock-oneplus](https://github.com/JoinChang/ghostlock-oneplus)
 - [x-spy/CVE-2026-43499-popsicle](https://github.com/x-spy/CVE-2026-43499-popsicle)
+
+## PICO 4 Ultra China toolkit
+
+This fork additionally ships a Windows one-click toolkit for the PICO 4 Ultra China (A9210 / sparrow, PICO OS 5.15.8.U, kernel `5.10.198-perf-g49587cd7a509-ab176`): connect via USB and run the script to get temporary root and apply anti-sleep settings. See [tools/pico-toolkit](tools/pico-toolkit/README.md).

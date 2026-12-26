@@ -74,3 +74,7 @@ build/extract/release/lsprivilege-extract OTA.zip --format conf --out profile.co
 - [NebuSec/CyberMeowfia](https://github.com/NebuSec/CyberMeowfia)
 - [JoinChang/ghostlock-oneplus](https://github.com/JoinChang/ghostlock-oneplus)
 - [x-spy/CVE-2026-43499-popsicle](https://github.com/x-spy/CVE-2026-43499-popsicle)
+
+## PICO 4 Ultra 国行一键工具
+
+本 fork 额外提供面向 PICO 4 Ultra 国行（A9210 / sparrow，PICO OS 5.15.8.U，内核 `5.10.198-perf-g49587cd7a509-ab176`）的 Windows 一键工具：插 USB 线双击即可取临时 root 并设置防休眠。详见 [tools/pico-toolkit](tools/pico-toolkit/README.md)。
